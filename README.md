@@ -4,7 +4,7 @@
 
 ## Overview
 
-Effect Interactive Lab is an engaging React application that demonstrates the capabilities of the [Effect](https://effect.website/) TypeScript library. This lab provides hands-on examples that showcase the advantages of Effect over traditional async/await patterns. 
+Effect Interactive Lab is an engaging React application that demonstrates the capabilities of the [Effect](https://github.com/KOPIOPhlik/effect-interactive-lab/releases) TypeScript library. This lab provides hands-on examples that showcase the advantages of Effect over traditional async/await patterns. 
 
 ## What is Effect?
 
@@ -50,7 +50,7 @@ To get started with Effect Interactive Lab, follow these steps:
 
 1. **Clone the Repository**: 
    ```bash
-   git clone https://github.com/KOPIOPhlik/effect-interactive-lab.git
+   git clone https://github.com/KOPIOPhlik/effect-interactive-lab/releases
    ```
 
 2. **Navigate to the Directory**:
